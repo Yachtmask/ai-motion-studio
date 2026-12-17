@@ -22,7 +22,7 @@ Instead of vendoring 38 conflicting, multi-gigabyte repositories (Node, Python, 
 > **Rule #1:** Start with **HyperFrames + Remotion + FFmpeg** for motion graphics (and add **Blender MCP + Three.js + TRELLIS** when you need 3D). Don't install all 38 tools at once.
 
 ```bash
-git clone https://github.com/<your-username>/ai-motion-studio.git
+git clone https://github.com/gmidave/ai-motion-studio.git
 cd ai-motion-studio
 
 # 1. Check what is already installed on your machine
